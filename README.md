@@ -11,17 +11,17 @@ C 학습 중
 
 ### Roadmap
 
-[] C
-[] C++
-[] STL
-[] 자료구조
-[] 알고리즘
-[] CS
-[] C#
-[] Unity
-[] Game Math
-[] Graphics
-[] DirectX
+[ ] C
+[ ] C++
+[ ] STL
+[ ] 자료구조
+[ ] 알고리즘
+[ ] CS
+[ ] C#
+[ ] Unity
+[ ] Game Math
+[ ] Graphics
+[ ] DirectX
 
 ### 규칙
 
